@@ -1,0 +1,38 @@
+name: outfit_oracle
+description: Outfit Oracle - Elegance Meets Confidence. A Fashion Outfit Recommendation System.
+
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.7.2
+
+dependencies:
+  flutter:
+    sdk: flutter
+  cupertino_icons: ^1.0.8
+  get: ^4.6.6
+  dio: ^5.4.0
+  image_picker: ^1.0.4
+  cached_network_image: ^3.3.1
+  shared_preferences: ^2.2.2
+  lottie: ^3.0.0
+  flutter_screenutil: ^5.9.0
+  supabase_flutter: ^2.3.4
+  google_fonts: ^6.3.2
+  google_generative_ai: any
+  flutter_markdown: ^0.7.3+1
+  url_launcher: ^6.3.2
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^5.0.0
+
+flutter:
+  uses-material-design: true
+
+  assets:
+    - assets/animations/
+    - assets/images/
